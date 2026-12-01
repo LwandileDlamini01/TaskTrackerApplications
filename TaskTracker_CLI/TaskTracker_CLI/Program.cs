@@ -11,6 +11,7 @@ namespace TaskTracker_CLI
         static void Main(string[] args)
         {
 
+
             //Wait and Close 
             Console.WriteLine("\nPress any key to exit...");
             Console.ReadKey();
