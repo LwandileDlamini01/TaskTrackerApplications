@@ -10,13 +10,17 @@ namespace TaskTracker_CLI
     {
         static void Main(string[] args)
         {
+            //Declare needed variables
+            bool isValid = false;
+            int menuOption;
+
             //Display Header
             Console.Write("".PadRight(25, '='));
             Console.Write("  task tracker  ".ToUpper());
             Console.Write("".PadRight(25, '='));
             Console.WriteLine("\n");
 
-            //Display menu options 
+            //Display menu options and Allow user to enter their option 
             Console.WriteLine("\t\tMENU:\n\n" +
                               "1. Add Task.\n" +
                               "2. Update Task Status [Done/ In Progress].\n" +
@@ -24,7 +28,21 @@ namespace TaskTracker_CLI
                               "4. List All Tasks.\n" +
                               "5. List All DONE Tasks.\n" +
                               "6. List All INCOMPLETE Tasks.\n" +
-                              "7. List All IN PROGRESS Tasks.");
+                              "7. List All IN PROGRESS Tasks.\n" +
+                              "8. Exit\n");
+            //Repeated ask user to enter an option until a valid integer, which is between the given range is entered
+            do
+            {
+                Console.Write("Option: ");
+                if (int.TryParse(Console.ReadLine(), out menuOption) && menuOption >= 1 && menuOption <= 8)
+                {
+                    isValid = true;
+                }
+            }
+            while (!isValid);
+            
+
+            //
 
             //Wait and Close 
             Console.WriteLine("\nPress any key to exit...");
