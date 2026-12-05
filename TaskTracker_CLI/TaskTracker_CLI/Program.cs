@@ -42,7 +42,28 @@ namespace TaskTracker_CLI
             while (!isValid);
             
 
-            //
+            //Switch statement based on the user's menu option
+            switch (menuOption)
+            {
+                case 1:
+                    break;
+                case 2:
+                    break;
+                case 3:
+                    break;
+                case 4:
+                    break;
+                case 5:
+                    break;
+                case 6:
+                    break;
+                case 7:
+                    break;
+                case 8:
+                    break;
+                default:
+                    break;
+            }
 
             //Wait and Close 
             Console.WriteLine("\nPress any key to exit...");
