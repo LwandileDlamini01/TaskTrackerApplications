@@ -20,8 +20,14 @@ namespace TaskTracker_CLI
             Console.Write("".PadRight(25, '='));
             Console.WriteLine("\n");
 
+            //Ask user to enter path to the file to save/read task
+            Console.ForegroundColor = ConsoleColor.DarkYellow;
+            Console.Write("Enter file name and extension [stored in bin\\debug folder]: ");
+            Console.ResetColor();
+            string filePath = Console.ReadLine();
+
             //Display menu options and Allow user to enter their option 
-            Console.WriteLine("\t\tMENU:\n\n" +
+            Console.WriteLine("\t\t\nMENU:\n\n" +
                               "1. Add Task.\n" +
                               "2. Update Task Status [Done/ In Progress].\n" +
                               "3. Delete Task.\n" +
