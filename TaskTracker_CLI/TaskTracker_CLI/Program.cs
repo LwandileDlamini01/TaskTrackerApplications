@@ -81,5 +81,35 @@ namespace TaskTracker_CLI
         {
 
         }
+
+        static void UpdateTaskStatus()
+        {
+
+        }
+
+        static void DeleteTask()
+        {
+
+        }
+
+        static void ViewListOfAllTasks()
+        {
+
+        }
+
+        static void ViewListOfAllDoneTasks()
+        {
+
+        }
+
+        static void ViewListOfAllIncompleteTasks()
+        {
+            
+        }
+
+        static void ViewListOfAllInProgressTasks()
+        {
+
+        }
     }
 }
