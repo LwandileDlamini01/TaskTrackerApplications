@@ -8,5 +8,14 @@ namespace TaskTracker_CLI
 {
     class Task
     {
+        //Properties
+
+        //Constructor
+        public Task()
+        {
+
+        }
+
+        //Methods
     }
 }

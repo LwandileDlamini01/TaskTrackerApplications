@@ -75,5 +75,11 @@ namespace TaskTracker_CLI
             Console.WriteLine("\nPress any key to exit...");
             Console.ReadKey();
         }
+        //Main
+
+        static void AddTask()
+        {
+
+        }
     }
 }
