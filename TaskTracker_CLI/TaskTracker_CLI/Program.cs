@@ -29,7 +29,7 @@ namespace TaskTracker_CLI
             //Display menu options and Allow user to enter their option 
             Console.WriteLine("\t\t\nMENU:\n\n" +
                               "1. Add Task.\n" +
-                              "2. Update Task Status [Done/ In Progress].\n" +
+                              "2. Update Task Status [DONE/ CURRENT].\n" +
                               "3. Delete Task.\n" +
                               "4. List All Tasks.\n" +
                               "5. List All DONE Tasks.\n" +
